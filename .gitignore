@@ -1,11 +1,18 @@
-Add-Content .gitignore "*.vs
-*.vscode
+.vs/
 *.user
+*.suo
+*.vscode/
+
 bin/
 obj/
-*.suo
-*.dbmdl
+TestResults/
+
+packages/
+*.nupkg
+*.nuget
+
+publish/
+
 *.log
-*.userosscache
-*.userprefs
-_TestResults/"
+*.tlog
+*.tmp
