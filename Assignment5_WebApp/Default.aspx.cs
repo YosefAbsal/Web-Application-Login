@@ -1,22 +1,22 @@
 ﻿using System;
 
-public partial class Default : System.Web.UI.Page
+namespace Assignment5_WebApp
 {
-    protected void Page_Load(object sender, EventArgs e)
+    public partial class Default : System.Web.UI.Page
     {
-        if (!User.Identity.IsAuthenticated)
+        protected void Page_Load(object sender, EventArgs e)
         {
-            Response.Redirect("Login.aspx");
+
+        }
+        protected void btnMember_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Member.aspx");
+        }
+
+        protected void btnStaff_Click(object sender, EventArgs e)
+        {
+            Response.Redirect("Staff.aspx");
         }
     }
-
-    protected void RedirectToMember(object sender, EventArgs e)
-    {
-        Response.Redirect("Member.aspx");
-    }
-
-    protected void RedirectToStaff(object sender, EventArgs e)
-    {
-        Response.Redirect("Staff.aspx");
-    }
 }
+

@@ -1,45 +1,36 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeFile="Default.aspx.cs" Inherits="Default" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Default.aspx.cs" Inherits="Assignment5_WebApp.Default" %>
 
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html>
 <head runat="server">
-    <title>Assignment 5 - Default Page</title>
+    <title>Welcome to Our Application</title>
 </head>
 <body>
     <form id="form1" runat="server">
-        <div style="text-align: center;">
-            <h1>Welcome to the Assignment 5 Web Application</h1>
-            <p>This application provides the following features:</p>
-            <ul>
-                <li>Member Registration and Login</li>
-                <li>Staff Management</li>
-                <li>Service Directory for Component Testing</li>
-            </ul>
-            <p>Use the buttons below to navigate:</p>
-            <asp:Button ID="btnMember" runat="server" Text="Member Page" OnClick="RedirectToMember" />
-            <asp:Button ID="btnStaff" runat="server" Text="Staff Page" OnClick="RedirectToStaff" />
-            <p>If you are not logged in, you will be redirected to the Login page.</p>
-
-            <h2>Service Directory</h2>
-            <table border="1" style="margin: 0 auto;">
-                <tr>
-                    <th>Provider</th>
-                    <th>Component Type</th>
-                    <th>Operation Name</th>
-                    <th>Parameters</th>
-                    <th>Return Type</th>
-                    <th>TryIt Link</th>
-                </tr>
-                <tr>
-                    <td>Member 1</td>
-                    <td>DLL</td>
-                    <td>EncryptPassword</td>
-                    <td>string password</td>
-                    <td>string</td>
-                    <td><a href="TryIt.aspx">Test EncryptPassword</a></td>
-                </tr>
-            </table>
-        </div>
+        <h1>Welcome to our Web Application</h1>
+        <p>To get started, please sign up or log in.</p>
+        <asp:Button ID="btnMember" runat="server" Text="Member Page" OnClick="btnMember_Click" />
+        <asp:Button ID="btnStaff" runat="server" Text="Staff Page" OnClick="btnStaff_Click" />
+        
+        <h2>Service Directory</h2>
+        <table border="1">
+            <tr>
+                <th>Provider Name</th>
+                <th>Component Type</th>
+                <th>Operation Name</th>
+                <th>Parameters</th>
+                <th>Return Type</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>Yahia Alqurnawi</td>
+                <td>WSDL Service</td>
+                <td>filter</td>
+                <td>string input</td>
+                <td>string</td>
+                <td>Filters out stop words from input text.</td>
+            </tr>
+        </table>
     </form>
 </body>
 </html>
