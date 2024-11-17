@@ -8,7 +8,7 @@
 <body>
     <form id="form1" runat="server">
         <h1>Welcome to our Web Application</h1>
-        <p>To get started, please sign up or log in.</p>
+        <p>To get started, please log in.</p>
         <asp:Button ID="btnMember" runat="server" Text="Member Page" OnClick="btnMember_Click" />
         <asp:Button ID="btnStaff" runat="server" Text="Staff Page" OnClick="btnStaff_Click" />
         
